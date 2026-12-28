@@ -1,6 +1,11 @@
 name: Import SFXMint CC0 game audio
 
 on:
+  push:
+    paths:
+      - 'README.md'
+      - '.github/workflows/import-sfxmint.yml'
+      - 'tools/import_sfxmint.py'
   workflow_dispatch:
     inputs:
       max_files:
